@@ -52,6 +52,10 @@ li:hover::before {
   color: white;
   background-color: var(--color-primary);
 }
+.swiper {
+  height: 100%;
+  width: 100%;
+}
 
 .swiper-pagination {
   display: flex !important;
@@ -97,12 +101,11 @@ li:hover::before {
 
 ::-webkit-scrollbar-track {
   width: 6px;
-
-  background-color: var(--color-primary);
+  background: white;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: white;
+  background-color: var(--color-primary);
   height: 6px;
   border-radius: 4px;
 }
@@ -120,7 +123,7 @@ li:hover::before {
     gap: 10px;
     background: white;
     color: black;
-    transform: translateX(200%);
+    transform: translateX(300%);
     transition: all 0.3s ease-in-out;
   }
   .menu.show {

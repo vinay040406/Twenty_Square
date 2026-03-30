@@ -21,7 +21,7 @@ export const FOOTER_LINKS = [
 export const FOOTER_SOCIAL_LINKS = [
   { src: "/Images/webp/instagram.webp" },
   { src: "/Images/webp/facebook.webp" },
-  { src: "/Images/webp/youtube.webp" },
+  { src: "/Images/webp/youtube (1).webp" },
 ];
 
 export const SQUARE_DATA = [

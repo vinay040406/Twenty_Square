@@ -5,13 +5,13 @@ import Link from "next/link";
 
 const Footer = () => {
   return (
-    <div className="w-full mx-auto bg-ternary pt-9.5 md:mt-20.25">
+    <div className="w-full mx-auto bg-ternary pt-9.5 lg:mt-25.25 z-20 ">
       <footer className="max-w-360 w-full mx-auto flex flex-col px-4 sm:px-6 lg:pl-8 lg:pr-[69.89px]">
         <div className="flex flex-col lg:flex-row justify-between gap-10 lg:gap-0 w-full">
           <div className="flex flex-col sm:flex-row w-full lg:w-1/2 gap-8 sm:gap-0 justify-between">
             <Link href={"/"} className="shrink-0">
               <Image
-                src={"/Images/webp/logo.webp"}
+                src={"/images/webp/logo.webp"}
                 height={60}
                 width={142}
                 alt="logo"
@@ -22,7 +22,7 @@ const Footer = () => {
             <ul className="md:flex flex-wrap grid grid-cols-2 gap-6 sm:gap-0 sm:justify-end w-full">
               {FOOTER_LINKS.map((item, i) => (
                 <div
-                  className="flex flex-col gap-3 min-w-30 sm:max-w-33.75 w-full"
+                  className="flex flex-col lg:gap-3 gap-1 min-w-30 sm:max-w-33.75 w-full"
                   key={i}
                 >
                   <h2 className="text-black font-medium mb-2 leading-150">
@@ -54,7 +54,7 @@ const Footer = () => {
           "
           >
             <Image
-              src={"/Images/webp/footer-help.webp"}
+              src={"/images/webp/footer-help.webp"}
               height={49}
               width={49}
               style={{ maxWidth: "47px", height: "47px" }}

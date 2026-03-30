@@ -1,4 +1,4 @@
-import { Geist, Geist_Mono, Inter_Tight } from "next/font/google";
+import { Inter_Tight } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/common/Navbar";
 import Footer from "@/components/common/Footer";
@@ -11,6 +11,11 @@ const interTight = Inter_Tight({
 export const metadata = {
   title: "Twenty Square",
   description: "A wonderful way to Transform your walls.",
+  openGraph: {
+    title: "Twenty Square",
+    description: "A wonderful way to Transform your walls.",
+    images: ["/meta-image.webp"],
+  },
 };
 
 export default function RootLayout({ children }) {

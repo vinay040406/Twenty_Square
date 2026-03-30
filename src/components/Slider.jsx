@@ -17,13 +17,14 @@ const Slider = () => {
       }}
     >
       {SLIDER_DATA.map((item, index) => (
-        <SwiperSlide key={index}>
+        <SwiperSlide key={index} style={{ width: "100%", height: "100%" }}>
           <Image
             src={item.src}
             width={707}
             height={707}
-            className="w-full h-auto"
+            className="w-full h-full object-cover block"
             alt="slide-3"
+            style={{ width: "100%", height: "100%" }}
           />
         </SwiperSlide>
       ))}

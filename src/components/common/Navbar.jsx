@@ -28,7 +28,7 @@ const Navbar = () => {
   return (
     <div
       className={`${scrolled ? "bg-white shadow-md" : "bg-[linear-gradient(180deg,#FFFFFF_0%,rgba(255,255,255,0)_100%)] "} 
-            w-full mx-auto fixed top-0 left-0 z-20 duration-300 ease-in `}
+            w-full mx-auto fixed top-0 left-0 z-50 duration-300 ease-in `}
     >
       <nav className="max-w-360 px-4 py-3 mx-auto flex justify-between items-center">
         <Link
@@ -37,7 +37,7 @@ const Navbar = () => {
           onClick={(prev) => setHamburgerState(!prev)}
         >
           <Image
-            src={"/Images/webp/logo.webp"}
+            src={"/images/webp/logo.webp"}
             width={"90"}
             height={"38"}
             alt="logo"
